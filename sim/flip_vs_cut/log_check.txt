@@ -1,0 +1,17 @@
+arms (edges, inner rings): [([1, 0, 5], ['R1', 'R3']), ([3, 2, 4], ['R2', 'R4'])]
+original model  Qe=1e+06 ro=1.0 keep: max difference 5.6e-17
+original model  Qe=1e+06 ro=1.0 flip: max difference 1.7e-17
+travelling-wave solver Qe=1e+06 ro=1.0: largest difference / peak {'keep': '1.7e-03', 'flip': '4.8e-03', 'remove': '2.4e-03', 'term': '1.7e-03', 'detune': '2.2e-03'}
+  lossless power balance: {'keep': '2.0e-10', 'flip': '1.8e-10', 'remove': '2.0e-10', 'term': '1.7e-10', 'detune': '2.5e-10'}
+original model  Qe=1e+06 ro=0.1 keep: max difference 2.8e-17
+original model  Qe=1e+06 ro=0.1 flip: max difference 1.4e-17
+travelling-wave solver Qe=1e+06 ro=0.1: largest difference / peak {'keep': '4.5e-03', 'flip': '5.6e-03', 'remove': '5.2e-03', 'term': '5.8e-03', 'detune': '5.1e-03'}
+  lossless power balance: {'keep': '7.0e-10', 'flip': '6.8e-10', 'remove': '1.1e-09', 'term': '2.3e-10', 'detune': '1.2e-09'}
+original model  Qe=7e+04 ro=1.0 keep: max difference 8.3e-17
+original model  Qe=7e+04 ro=1.0 flip: max difference 2.8e-17
+travelling-wave solver Qe=7e+04 ro=1.0: largest difference / peak {'keep': '2.1e-02', 'flip': '6.0e-02', 'remove': '3.1e-02', 'term': '2.2e-02', 'detune': '2.9e-02'}
+  lossless power balance: {'keep': '1.3e-11', 'flip': '1.3e-11', 'remove': '1.4e-11', 'term': '1.2e-11', 'detune': '1.7e-11'}
+
+real	0m7.294s
+user	0m0.031s
+sys	0m0.031s

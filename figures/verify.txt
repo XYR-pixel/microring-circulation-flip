@@ -1,0 +1,4 @@
+0 flips                S 1.0000 total peak 0.0806, lowest over loop phase 9.3e-07, ports (CCW, CW) [0.     0.0806], largest difference from the main model / peak 8.4e-03
+1 flip                 S 0.0091 total peak 0.0400, lowest over loop phase 4.0e-02, ports (CCW, CW) [0.0197 0.0203], largest difference from the main model / peak 9.2e-03
+2 flips, one per arm   S 0.9999 total peak 0.0801, lowest over loop phase 5.5e-06, ports (CCW, CW) [0.0801 0.    ], largest difference from the main model / peak 5.8e-03
+2 flips, same arm      S 0.9999 total peak 0.0812, lowest over loop phase 1.9e-06, ports (CCW, CW) [0.     0.0812]

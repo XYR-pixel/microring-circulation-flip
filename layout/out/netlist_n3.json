@@ -1,0 +1,6991 @@
+{
+  "schema_version": 1,
+  "layout_revision": "v4",
+  "n_layers": 3,
+  "pitch_um": 786.993,
+  "counts": {
+    "rings": 24,
+    "ring_ports": 72,
+    "ring_bus_ends": 144,
+    "edge_mzis": 30,
+    "input_mzis": 4,
+    "total_mzis": 34,
+    "input_waveguides": 4,
+    "output_ring_ports": 4,
+    "output_waveguides": 8,
+    "boundary_terminations": 8,
+    "input_spare_terminations": 4,
+    "total_terminations": 12,
+    "ring_heaters": 24,
+    "mzi_arm_heaters": 34,
+    "relative_phase_heaters": 64,
+    "total_heaters": 122
+  },
+  "pulley_convention": {
+    "view": "from +z, +x right and +y up",
+    "end1": {
+      "launches": "CW",
+      "emits_ring_mode": "CCW"
+    },
+    "end2": {
+      "launches": "CCW",
+      "emits_ring_mode": "CW"
+    },
+    "geometry_check": {
+      "status": "pass",
+      "pulleys_checked": 72
+    }
+  },
+  "edge_path_ranges_um": {
+    "upper_long": {
+      "min": 804.822035,
+      "max": 804.822035
+    },
+    "lower_short": {
+      "min": 490.663035,
+      "max": 490.663035
+    }
+  },
+  "rings": [
+    {
+      "id": "R0",
+      "center_um": [
+        -1967.4825,
+        -681.555931
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "input_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -2116.366499,
+                -685.555931
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -2116.366499,
+                -677.555931
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I1"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1896.504602,
+                -550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M4"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1889.576399,
+                -554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M4"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1889.576399,
+                -808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1896.504602,
+                -812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M1"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R1",
+      "center_um": [
+        -1967.4825,
+        681.555931
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "input_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -2116.366499,
+                677.555931
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I2"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -2116.366499,
+                685.555931
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I2"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1896.504602,
+                812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M6"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1889.576399,
+                808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M6"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1889.576399,
+                554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M3"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1896.504602,
+                550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M3"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "center_um": [
+        -1573.986,
+        -1363.111861
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1425.102001,
+                -1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M0"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1425.102001,
+                -1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M0"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1651.892101,
+                -1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1644.963898,
+                -1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M1"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "input_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1644.963898,
+                -1494.049187
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I3"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1651.892101,
+                -1490.049187
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I3"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "center_um": [
+        -1573.986,
+        0.0
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1425.102001,
+                4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M2"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1425.102001,
+                -4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M2"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1651.892101,
+                126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M3"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1644.963898,
+                130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M3"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1644.963898,
+                -130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M4"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1651.892101,
+                -126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M4"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R4",
+      "center_um": [
+        -1573.986,
+        1363.111861
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1425.102001,
+                1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M5"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1425.102001,
+                1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M5"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "input_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1651.892101,
+                1490.049187
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I4"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1644.963898,
+                1494.049187
+              ],
+              "connection": {
+                "type": "input_mzi",
+                "id": "I4"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -1644.963898,
+                1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M6"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -1651.892101,
+                1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M6"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R5",
+      "center_um": [
+        -786.993,
+        -1363.111861
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -935.876999,
+                -1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M0"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -935.876999,
+                -1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M0"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -716.015102,
+                -1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M11"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -709.086899,
+                -1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M11"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -709.086899,
+                -1490.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M8"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -716.015102,
+                -1494.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M8"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R6",
+      "center_um": [
+        -786.993,
+        0.0
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -935.876999,
+                -4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M2"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -935.876999,
+                4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M2"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -716.015102,
+                130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M14"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -709.086899,
+                126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M14"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -709.086899,
+                -126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M10"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -716.015102,
+                -130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M10"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R7",
+      "center_um": [
+        -786.993,
+        1363.111861
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -935.876999,
+                1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M5"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -935.876999,
+                1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M5"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -716.015102,
+                1494.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M16"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -709.086899,
+                1490.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M16"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -709.086899,
+                1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M13"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -716.015102,
+                1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M13"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R8",
+      "center_um": [
+        -393.4965,
+        -2044.667792
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -244.612501,
+                -2040.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M7"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -244.612501,
+                -2048.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M7"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -471.402601,
+                -1917.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M8"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -464.474398,
+                -1913.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M8"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "termination",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -464.474398,
+                -2175.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T5_1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -471.402601,
+                -2171.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T5_2"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R9",
+      "center_um": [
+        -393.4965,
+        -681.555931
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -244.612501,
+                -677.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M9"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -244.612501,
+                -685.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M9"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -471.402601,
+                -554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M10"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -464.474398,
+                -550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M10"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -464.474398,
+                -812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M11"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -471.402601,
+                -808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M11"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R10",
+      "center_um": [
+        -393.4965,
+        681.555931
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -244.612501,
+                685.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M12"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -244.612501,
+                677.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M12"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -471.402601,
+                808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M13"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -464.474398,
+                812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M13"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -464.474398,
+                550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M14"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -471.402601,
+                554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M14"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R11",
+      "center_um": [
+        -393.4965,
+        2044.667792
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -244.612501,
+                2048.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M15"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -244.612501,
+                2040.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M15"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "termination",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -471.402601,
+                2171.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T6_1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -464.474398,
+                2175.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T6_2"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                -464.474398,
+                1913.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M16"
+              }
+            },
+            "end2": {
+              "center_um": [
+                -471.402601,
+                1917.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M16"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R12",
+      "center_um": [
+        393.4965,
+        -2044.667792
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                244.612501,
+                -2048.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M7"
+              }
+            },
+            "end2": {
+              "center_um": [
+                244.612501,
+                -2040.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M7"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                464.474398,
+                -1913.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M19"
+              }
+            },
+            "end2": {
+              "center_um": [
+                471.402601,
+                -1917.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M19"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "termination",
+          "ends": {
+            "end1": {
+              "center_um": [
+                471.402601,
+                -2171.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T7_1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                464.474398,
+                -2175.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T7_2"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R13",
+      "center_um": [
+        393.4965,
+        -681.555931
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                244.612501,
+                -685.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M9"
+              }
+            },
+            "end2": {
+              "center_um": [
+                244.612501,
+                -677.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M9"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                464.474398,
+                -550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M22"
+              }
+            },
+            "end2": {
+              "center_um": [
+                471.402601,
+                -554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M22"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                471.402601,
+                -808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M18"
+              }
+            },
+            "end2": {
+              "center_um": [
+                464.474398,
+                -812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M18"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R14",
+      "center_um": [
+        393.4965,
+        681.555931
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                244.612501,
+                677.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M12"
+              }
+            },
+            "end2": {
+              "center_um": [
+                244.612501,
+                685.555931
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M12"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                464.474398,
+                812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M25"
+              }
+            },
+            "end2": {
+              "center_um": [
+                471.402601,
+                808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M25"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                471.402601,
+                554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M21"
+              }
+            },
+            "end2": {
+              "center_um": [
+                464.474398,
+                550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M21"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R15",
+      "center_um": [
+        393.4965,
+        2044.667792
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                244.612501,
+                2040.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M15"
+              }
+            },
+            "end2": {
+              "center_um": [
+                244.612501,
+                2048.667792
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M15"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "termination",
+          "ends": {
+            "end1": {
+              "center_um": [
+                464.474398,
+                2175.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T8_1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                471.402601,
+                2171.605117
+              ],
+              "connection": {
+                "type": "termination",
+                "id": "T8_2"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                471.402601,
+                1917.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M24"
+              }
+            },
+            "end2": {
+              "center_um": [
+                464.474398,
+                1913.730466
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M24"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R16",
+      "center_um": [
+        786.993,
+        -1363.111861
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                935.876999,
+                -1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M17"
+              }
+            },
+            "end2": {
+              "center_um": [
+                935.876999,
+                -1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M17"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                709.086899,
+                -1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M18"
+              }
+            },
+            "end2": {
+              "center_um": [
+                716.015102,
+                -1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M18"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                716.015102,
+                -1494.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M19"
+              }
+            },
+            "end2": {
+              "center_um": [
+                709.086899,
+                -1490.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M19"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R17",
+      "center_um": [
+        786.993,
+        0.0
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                935.876999,
+                4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M20"
+              }
+            },
+            "end2": {
+              "center_um": [
+                935.876999,
+                -4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M20"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                709.086899,
+                126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M21"
+              }
+            },
+            "end2": {
+              "center_um": [
+                716.015102,
+                130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M21"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                716.015102,
+                -130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M22"
+              }
+            },
+            "end2": {
+              "center_um": [
+                709.086899,
+                -126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M22"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R18",
+      "center_um": [
+        786.993,
+        1363.111861
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                935.876999,
+                1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M23"
+              }
+            },
+            "end2": {
+              "center_um": [
+                935.876999,
+                1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M23"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                709.086899,
+                1490.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M24"
+              }
+            },
+            "end2": {
+              "center_um": [
+                716.015102,
+                1494.049187
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M24"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                716.015102,
+                1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M25"
+              }
+            },
+            "end2": {
+              "center_um": [
+                709.086899,
+                1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M25"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R19",
+      "center_um": [
+        1573.986,
+        -1363.111861
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1425.102001,
+                -1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M17"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1425.102001,
+                -1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M17"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1644.963898,
+                -1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M27"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1651.892101,
+                -1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M27"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "output",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1651.892101,
+                -1490.049187
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT01_O1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1644.963898,
+                -1494.049187
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT01_O2"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R20",
+      "center_um": [
+        1573.986,
+        0.0
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1425.102001,
+                -4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M20"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1425.102001,
+                4.0
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M20"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1644.963898,
+                130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M29"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1651.892101,
+                126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M29"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1651.892101,
+                -126.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M26"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1644.963898,
+                -130.937326
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M26"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R21",
+      "center_um": [
+        1573.986,
+        1363.111861
+      ],
+      "sublattice": "B",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 180.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1425.102001,
+                1359.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M23"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1425.102001,
+                1367.111861
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M23"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 60.0,
+          "connection_type": "output",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1644.963898,
+                1494.049187
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT04_O1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1651.892101,
+                1490.049187
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT04_O2"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 300.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1651.892101,
+                1236.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M28"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1644.963898,
+                1232.174536
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M28"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R22",
+      "center_um": [
+        1967.4825,
+        -681.555931
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "output",
+          "ends": {
+            "end1": {
+              "center_um": [
+                2116.366499,
+                -677.555931
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT02_O1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                2116.366499,
+                -685.555931
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT02_O2"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1889.576399,
+                -554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M26"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1896.504602,
+                -550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M26"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1896.504602,
+                -812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M27"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1889.576399,
+                -808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M27"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "R23",
+      "center_um": [
+        1967.4825,
+        681.555931
+      ],
+      "sublattice": "A",
+      "radius_um": 50.0,
+      "ports": {
+        "W": {
+          "direction_deg": 0.0,
+          "connection_type": "output",
+          "ends": {
+            "end1": {
+              "center_um": [
+                2116.366499,
+                685.555931
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT03_O1"
+              }
+            },
+            "end2": {
+              "center_um": [
+                2116.366499,
+                677.555931
+              ],
+              "connection": {
+                "type": "output",
+                "id": "OUT03_O2"
+              }
+            }
+          }
+        },
+        "U": {
+          "direction_deg": 120.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1889.576399,
+                808.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M28"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1896.504602,
+                812.493256
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M28"
+              }
+            }
+          }
+        },
+        "D": {
+          "direction_deg": 240.0,
+          "connection_type": "edge_mzi",
+          "ends": {
+            "end1": {
+              "center_um": [
+                1896.504602,
+                550.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M29"
+              }
+            },
+            "end2": {
+              "center_um": [
+                1889.576399,
+                554.618605
+              ],
+              "connection": {
+                "type": "edge_mzi",
+                "id": "M29"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "M0",
+      "ring_a": {
+        "ring_id": "R2",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R5",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M0p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M0m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M0h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M0p",
+          "a": {
+            "ring_id": "R2",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA01",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB02",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB0h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M0m",
+          "a": {
+            "ring_id": "R2",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA02",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA0h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB01",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M1",
+      "ring_a": {
+        "ring_id": "R2",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R0",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M1p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M1m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M1h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M1p",
+          "a": {
+            "ring_id": "R2",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA11",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R0",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB12",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB1h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M1m",
+          "a": {
+            "ring_id": "R2",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA12",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA1h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R0",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB11",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "ring_a": {
+        "ring_id": "R3",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R6",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M2p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M2m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M2h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M2p",
+          "a": {
+            "ring_id": "R3",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA21",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB22",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB2h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M2m",
+          "a": {
+            "ring_id": "R3",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA22",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA2h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB21",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "ring_a": {
+        "ring_id": "R3",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R1",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M3p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M3m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M3h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M3p",
+          "a": {
+            "ring_id": "R3",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA31",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R1",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB32",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB3h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M3m",
+          "a": {
+            "ring_id": "R3",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA32",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA3h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R1",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB31",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "ring_a": {
+        "ring_id": "R3",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R0",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M4p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M4m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M4h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M4p",
+          "a": {
+            "ring_id": "R3",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA41",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R0",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB42",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB4h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M4m",
+          "a": {
+            "ring_id": "R3",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA42",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA4h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R0",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB41",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "ring_a": {
+        "ring_id": "R4",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R7",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M5p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M5m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M5h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M5p",
+          "a": {
+            "ring_id": "R4",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA51",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB52",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB5h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M5m",
+          "a": {
+            "ring_id": "R4",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA52",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA5h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB51",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "ring_a": {
+        "ring_id": "R4",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R1",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M6p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M6m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M6h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M6p",
+          "a": {
+            "ring_id": "R4",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA61",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R1",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB62",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB6h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M6m",
+          "a": {
+            "ring_id": "R4",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA62",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA6h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R1",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB61",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "ring_a": {
+        "ring_id": "R8",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R12",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M7p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M7m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M7h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M7p",
+          "a": {
+            "ring_id": "R8",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA71",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R12",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB72",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB7h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M7m",
+          "a": {
+            "ring_id": "R8",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA72",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA7h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R12",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB71",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "ring_a": {
+        "ring_id": "R8",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R5",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M8p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M8m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M8h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M8p",
+          "a": {
+            "ring_id": "R8",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA81",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB82",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB8h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M8m",
+          "a": {
+            "ring_id": "R8",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA82",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA8h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB81",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "ring_a": {
+        "ring_id": "R9",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R13",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M9p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M9m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M9h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M9p",
+          "a": {
+            "ring_id": "R9",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA91",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB92",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB9h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M9m",
+          "a": {
+            "ring_id": "R9",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA92",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA9h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB91",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "ring_a": {
+        "ring_id": "R9",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R6",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M10p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M10m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M10h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M10p",
+          "a": {
+            "ring_id": "R9",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA101",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB102",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB10h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M10m",
+          "a": {
+            "ring_id": "R9",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA102",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA10h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB101",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "ring_a": {
+        "ring_id": "R9",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R5",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M11p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M11m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M11h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M11p",
+          "a": {
+            "ring_id": "R9",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA111",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB112",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB11h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M11m",
+          "a": {
+            "ring_id": "R9",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA112",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA11h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R5",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB111",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "ring_a": {
+        "ring_id": "R10",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R14",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M12p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M12m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M12h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M12p",
+          "a": {
+            "ring_id": "R10",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA121",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB122",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB12h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M12m",
+          "a": {
+            "ring_id": "R10",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA122",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA12h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB121",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M13",
+      "ring_a": {
+        "ring_id": "R10",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R7",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M13p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M13m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M13h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M13p",
+          "a": {
+            "ring_id": "R10",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA131",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB132",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB13h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M13m",
+          "a": {
+            "ring_id": "R10",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA132",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA13h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB131",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M14",
+      "ring_a": {
+        "ring_id": "R10",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R6",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M14p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M14m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M14h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M14p",
+          "a": {
+            "ring_id": "R10",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA141",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB142",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB14h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M14m",
+          "a": {
+            "ring_id": "R10",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA142",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA14h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R6",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB141",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M15",
+      "ring_a": {
+        "ring_id": "R11",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R15",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M15p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M15m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M15h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M15p",
+          "a": {
+            "ring_id": "R11",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA151",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R15",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB152",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB15h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M15m",
+          "a": {
+            "ring_id": "R11",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA152",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA15h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R15",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB151",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "ring_a": {
+        "ring_id": "R11",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R7",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M16p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M16m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M16h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M16p",
+          "a": {
+            "ring_id": "R11",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA161",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB162",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB16h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M16m",
+          "a": {
+            "ring_id": "R11",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA162",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA16h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R7",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB161",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M17",
+      "ring_a": {
+        "ring_id": "R16",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R19",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M17p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M17m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M17h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M17p",
+          "a": {
+            "ring_id": "R16",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA171",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R19",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB172",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB17h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M17m",
+          "a": {
+            "ring_id": "R16",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA172",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA17h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R19",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB171",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M18",
+      "ring_a": {
+        "ring_id": "R16",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R13",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M18p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M18m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M18h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M18p",
+          "a": {
+            "ring_id": "R16",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA181",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB182",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB18h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M18m",
+          "a": {
+            "ring_id": "R16",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA182",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA18h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB181",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M19",
+      "ring_a": {
+        "ring_id": "R16",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R12",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M19p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M19m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M19h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M19p",
+          "a": {
+            "ring_id": "R16",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA191",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R12",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB192",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB19h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M19m",
+          "a": {
+            "ring_id": "R16",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA192",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA19h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R12",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB191",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M20",
+      "ring_a": {
+        "ring_id": "R17",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R20",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M20p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M20m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M20h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M20p",
+          "a": {
+            "ring_id": "R17",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA201",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB202",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB20h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M20m",
+          "a": {
+            "ring_id": "R17",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA202",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA20h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB201",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M21",
+      "ring_a": {
+        "ring_id": "R17",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R14",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M21p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M21m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M21h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M21p",
+          "a": {
+            "ring_id": "R17",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA211",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB212",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB21h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M21m",
+          "a": {
+            "ring_id": "R17",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA212",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA21h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB211",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M22",
+      "ring_a": {
+        "ring_id": "R17",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R13",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M22p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M22m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M22h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M22p",
+          "a": {
+            "ring_id": "R17",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA221",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB222",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB22h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M22m",
+          "a": {
+            "ring_id": "R17",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA222",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA22h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R13",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB221",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M23",
+      "ring_a": {
+        "ring_id": "R18",
+        "port": "W"
+      },
+      "ring_b": {
+        "ring_id": "R21",
+        "port": "W"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M23p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M23m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M23h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M23p",
+          "a": {
+            "ring_id": "R18",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA231",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R21",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB232",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB23h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M23m",
+          "a": {
+            "ring_id": "R18",
+            "port": "W",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA232",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA23h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R21",
+            "port": "W",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB231",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M24",
+      "ring_a": {
+        "ring_id": "R18",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R15",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M24p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M24m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M24h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M24p",
+          "a": {
+            "ring_id": "R18",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA241",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R15",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB242",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB24h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M24m",
+          "a": {
+            "ring_id": "R18",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA242",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA24h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R15",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB241",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M25",
+      "ring_a": {
+        "ring_id": "R18",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R14",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M25p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M25m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M25h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M25p",
+          "a": {
+            "ring_id": "R18",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA251",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB252",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB25h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M25m",
+          "a": {
+            "ring_id": "R18",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA252",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA25h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R14",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB251",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M26",
+      "ring_a": {
+        "ring_id": "R22",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R20",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M26p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M26m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M26h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M26p",
+          "a": {
+            "ring_id": "R22",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA261",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB262",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB26h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M26m",
+          "a": {
+            "ring_id": "R22",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA262",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA26h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB261",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M27",
+      "ring_a": {
+        "ring_id": "R22",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R19",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M27p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M27m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M27h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M27p",
+          "a": {
+            "ring_id": "R22",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA271",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R19",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB272",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB27h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M27m",
+          "a": {
+            "ring_id": "R22",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA272",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA27h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R19",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB271",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M28",
+      "ring_a": {
+        "ring_id": "R23",
+        "port": "U"
+      },
+      "ring_b": {
+        "ring_id": "R21",
+        "port": "D"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M28p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M28m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M28h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M28p",
+          "a": {
+            "ring_id": "R23",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA281",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R21",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB282",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB28h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M28m",
+          "a": {
+            "ring_id": "R23",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA282",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA28h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R21",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB281",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    },
+    {
+      "id": "M29",
+      "ring_a": {
+        "ring_id": "R23",
+        "port": "D"
+      },
+      "ring_b": {
+        "ring_id": "R20",
+        "port": "U"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "M29p",
+          "between_couplers_length_um": 501.467379
+        },
+        "lower_short": {
+          "waveguide_id": "M29m",
+          "between_couplers_length_um": 187.308379
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "M29h",
+        "arm": "lower_short"
+      },
+      "waveguides": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "M29p",
+          "a": {
+            "ring_id": "R23",
+            "port": "D",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PA291",
+              "length_um": 68.0,
+              "heater": null
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "U",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PB292",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PB29h",
+                "length_um": 60.0
+              }
+            }
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "M29m",
+          "a": {
+            "ring_id": "R23",
+            "port": "D",
+            "bus_end": "end2",
+            "phase_link": {
+              "waveguide_id": "PA292",
+              "length_um": 68.0,
+              "heater": {
+                "id": "PA29h",
+                "length_um": 60.0
+              }
+            }
+          },
+          "b": {
+            "ring_id": "R20",
+            "port": "U",
+            "bus_end": "end1",
+            "phase_link": {
+              "waveguide_id": "PB291",
+              "length_um": 68.0,
+              "heater": null
+            }
+          }
+        }
+      ],
+      "paths": [
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end1",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end2",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        },
+        {
+          "from_bus_end": "end2",
+          "to_bus_end": "end1",
+          "shared_sections_um": {
+            "before_mzi": 68.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 303.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 804.822035,
+            "lower_short": 490.663035
+          }
+        }
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "IN01",
+      "chip_port": "IN01",
+      "mzi_id": "I3",
+      "ring": {
+        "ring_id": "R2",
+        "port": "D"
+      },
+      "active_input_lane": "lower_short",
+      "facet_route_length_um": 870.245454,
+      "spare_input_termination": {
+        "id": "TI3",
+        "mzi_input_lane": "upper_long",
+        "length_um": 131.415927,
+        "type": "zero_tip_taper"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "I3p",
+          "between_couplers_length_um": 454.159
+        },
+        "lower_short": {
+          "waveguide_id": "I3m",
+          "between_couplers_length_um": 140.0
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "I3h",
+        "arm": "lower_short"
+      },
+      "mzi_outputs": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "I3p",
+          "ring_id": "R2",
+          "port": "D",
+          "bus_end": "end2",
+          "phase_link": {
+            "waveguide_id": "PI32",
+            "length_um": 68.0,
+            "heater": {
+              "id": "PI3h",
+              "length_um": 60.0
+            }
+          },
+          "shared_sections_um": {
+            "before_mzi": 870.245454,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 1105.60011
+          },
+          "path_lengths_um": {
+            "upper_long": 1559.75911,
+            "lower_short": 1245.60011
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "I3m",
+          "ring_id": "R2",
+          "port": "D",
+          "bus_end": "end1",
+          "phase_link": {
+            "waveguide_id": "PI31",
+            "length_um": 68.0,
+            "heater": null
+          },
+          "shared_sections_um": {
+            "before_mzi": 870.245454,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 1105.60011
+          },
+          "path_lengths_um": {
+            "upper_long": 1559.75911,
+            "lower_short": 1245.60011
+          }
+        }
+      ]
+    },
+    {
+      "id": "IN02",
+      "chip_port": "IN02",
+      "mzi_id": "I1",
+      "ring": {
+        "ring_id": "R0",
+        "port": "W"
+      },
+      "active_input_lane": "lower_short",
+      "facet_route_length_um": 195.0,
+      "spare_input_termination": {
+        "id": "TI1",
+        "mzi_input_lane": "upper_long",
+        "length_um": 100.0,
+        "type": "zero_tip_taper"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "I1p",
+          "between_couplers_length_um": 454.159
+        },
+        "lower_short": {
+          "waveguide_id": "I1m",
+          "between_couplers_length_um": 140.0
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "I1h",
+        "arm": "lower_short"
+      },
+      "mzi_outputs": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "I1p",
+          "ring_id": "R0",
+          "port": "W",
+          "bus_end": "end2",
+          "phase_link": {
+            "waveguide_id": "PI12",
+            "length_um": 68.0,
+            "heater": {
+              "id": "PI1h",
+              "length_um": 60.0
+            }
+          },
+          "shared_sections_um": {
+            "before_mzi": 195.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 430.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 884.513656,
+            "lower_short": 570.354656
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "I1m",
+          "ring_id": "R0",
+          "port": "W",
+          "bus_end": "end1",
+          "phase_link": {
+            "waveguide_id": "PI11",
+            "length_um": 68.0,
+            "heater": null
+          },
+          "shared_sections_um": {
+            "before_mzi": 195.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 430.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 884.513656,
+            "lower_short": 570.354656
+          }
+        }
+      ]
+    },
+    {
+      "id": "IN03",
+      "chip_port": "IN03",
+      "mzi_id": "I2",
+      "ring": {
+        "ring_id": "R1",
+        "port": "W"
+      },
+      "active_input_lane": "lower_short",
+      "facet_route_length_um": 195.0,
+      "spare_input_termination": {
+        "id": "TI2",
+        "mzi_input_lane": "upper_long",
+        "length_um": 100.0,
+        "type": "zero_tip_taper"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "I2p",
+          "between_couplers_length_um": 454.159
+        },
+        "lower_short": {
+          "waveguide_id": "I2m",
+          "between_couplers_length_um": 140.0
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "I2h",
+        "arm": "lower_short"
+      },
+      "mzi_outputs": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "I2p",
+          "ring_id": "R1",
+          "port": "W",
+          "bus_end": "end2",
+          "phase_link": {
+            "waveguide_id": "PI22",
+            "length_um": 68.0,
+            "heater": {
+              "id": "PI2h",
+              "length_um": 60.0
+            }
+          },
+          "shared_sections_um": {
+            "before_mzi": 195.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 430.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 884.513656,
+            "lower_short": 570.354656
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "I2m",
+          "ring_id": "R1",
+          "port": "W",
+          "bus_end": "end1",
+          "phase_link": {
+            "waveguide_id": "PI21",
+            "length_um": 68.0,
+            "heater": null
+          },
+          "shared_sections_um": {
+            "before_mzi": 195.0,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 430.354656
+          },
+          "path_lengths_um": {
+            "upper_long": 884.513656,
+            "lower_short": 570.354656
+          }
+        }
+      ]
+    },
+    {
+      "id": "IN04",
+      "chip_port": "IN04",
+      "mzi_id": "I4",
+      "ring": {
+        "ring_id": "R4",
+        "port": "U"
+      },
+      "active_input_lane": "lower_short",
+      "facet_route_length_um": 861.867874,
+      "spare_input_termination": {
+        "id": "TI4",
+        "mzi_input_lane": "upper_long",
+        "length_um": 139.793507,
+        "type": "zero_tip_taper"
+      },
+      "dL_um": 314.159,
+      "arms": {
+        "upper_long": {
+          "waveguide_id": "I4p",
+          "between_couplers_length_um": 454.159
+        },
+        "lower_short": {
+          "waveguide_id": "I4m",
+          "between_couplers_length_um": 140.0
+        }
+      },
+      "mzi_arm_heater": {
+        "id": "I4h",
+        "arm": "lower_short"
+      },
+      "mzi_outputs": [
+        {
+          "lane": "upper_long",
+          "waveguide_id": "I4p",
+          "ring_id": "R4",
+          "port": "U",
+          "bus_end": "end2",
+          "phase_link": {
+            "waveguide_id": "PI42",
+            "length_um": 68.0,
+            "heater": {
+              "id": "PI4h",
+              "length_um": 60.0
+            }
+          },
+          "shared_sections_um": {
+            "before_mzi": 861.867874,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 1097.22253
+          },
+          "path_lengths_um": {
+            "upper_long": 1551.38153,
+            "lower_short": 1237.22253
+          }
+        },
+        {
+          "lane": "lower_short",
+          "waveguide_id": "I4m",
+          "ring_id": "R4",
+          "port": "U",
+          "bus_end": "end1",
+          "phase_link": {
+            "waveguide_id": "PI41",
+            "length_um": 68.0,
+            "heater": null
+          },
+          "shared_sections_um": {
+            "before_mzi": 861.867874,
+            "input_coupler": 83.677328,
+            "output_coupler": 83.677328,
+            "after_mzi": 68.0,
+            "total": 1097.22253
+          },
+          "path_lengths_um": {
+            "upper_long": 1551.38153,
+            "lower_short": 1237.22253
+          }
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "id": "OUT01_O1",
+      "chip_port": "OUT01_O1",
+      "output_pair": "OUT01",
+      "lane": "O1",
+      "ring_id": "R19",
+      "port": "D",
+      "bus_end": "end1",
+      "path_length_um": 768.657336
+    },
+    {
+      "id": "OUT01_O2",
+      "chip_port": "OUT01_O2",
+      "output_pair": "OUT01",
+      "lane": "O2",
+      "ring_id": "R19",
+      "port": "D",
+      "bus_end": "end2",
+      "path_length_um": 777.034917
+    },
+    {
+      "id": "OUT02_O1",
+      "chip_port": "OUT02_O1",
+      "output_pair": "OUT02",
+      "lane": "O1",
+      "ring_id": "R22",
+      "port": "W",
+      "bus_end": "end1",
+      "path_length_um": 288.747774
+    },
+    {
+      "id": "OUT02_O2",
+      "chip_port": "OUT02_O2",
+      "output_pair": "OUT02",
+      "lane": "O2",
+      "ring_id": "R22",
+      "port": "W",
+      "bus_end": "end2",
+      "path_length_um": 288.747774
+    },
+    {
+      "id": "OUT03_O1",
+      "chip_port": "OUT03_O1",
+      "output_pair": "OUT03",
+      "lane": "O1",
+      "ring_id": "R23",
+      "port": "W",
+      "bus_end": "end1",
+      "path_length_um": 288.747774
+    },
+    {
+      "id": "OUT03_O2",
+      "chip_port": "OUT03_O2",
+      "output_pair": "OUT03",
+      "lane": "O2",
+      "ring_id": "R23",
+      "port": "W",
+      "bus_end": "end2",
+      "path_length_um": 288.747774
+    },
+    {
+      "id": "OUT04_O1",
+      "chip_port": "OUT04_O1",
+      "output_pair": "OUT04",
+      "lane": "O1",
+      "ring_id": "R21",
+      "port": "U",
+      "bus_end": "end1",
+      "path_length_um": 777.034917
+    },
+    {
+      "id": "OUT04_O2",
+      "chip_port": "OUT04_O2",
+      "output_pair": "OUT04",
+      "lane": "O2",
+      "ring_id": "R21",
+      "port": "U",
+      "bus_end": "end2",
+      "path_length_um": 768.657336
+    }
+  ],
+  "terminations": [
+    {
+      "id": "T5_1",
+      "ring_id": "R8",
+      "port": "D",
+      "bus_end": "end1",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T5_2",
+      "ring_id": "R8",
+      "port": "D",
+      "bus_end": "end2",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T6_1",
+      "ring_id": "R11",
+      "port": "U",
+      "bus_end": "end1",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T6_2",
+      "ring_id": "R11",
+      "port": "U",
+      "bus_end": "end2",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T7_1",
+      "ring_id": "R12",
+      "port": "D",
+      "bus_end": "end1",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T7_2",
+      "ring_id": "R12",
+      "port": "D",
+      "bus_end": "end2",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T8_1",
+      "ring_id": "R15",
+      "port": "U",
+      "bus_end": "end1",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    },
+    {
+      "id": "T8_2",
+      "ring_id": "R15",
+      "port": "U",
+      "bus_end": "end2",
+      "type": "zero_tip_taper",
+      "length_um": 80.0
+    }
+  ]
+}

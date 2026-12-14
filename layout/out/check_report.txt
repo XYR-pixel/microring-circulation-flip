@@ -1,0 +1,39 @@
+Layout v4 verification | gdsfactory 9.51.0
+Minimum WG edge spacing 0.300 um outside intended coupling windows.
+Checks use exported GDS regions and the declared port graph; optical response and foundry rules are outside scope.
+
+pulley_ring: PASS
+  Rings=1, MZIs=0 (edge=0, input=0), inputs=0, outputs=0
+  Heaters=1 (ring=1, MZI-arm=0, relative-phase=0), estimated DC pads=2 (includes common ground)
+  Waveguide terminations=0 (input spare=0, unused boundary=0), exposed component ports=6, WG seams=0
+  device bbox=231.771 x 262.374 um
+  Minimum unrelated-waveguide gap=>=10 um; intended coupling interfaces=3
+  Ring port audit: 3 pulleys, 6 distinct bus ends used once, CW/CCW verified
+
+unit_cell: PASS
+  Rings=1, MZIs=1 (edge=0, input=1), inputs=1, outputs=0
+  Heaters=3 (ring=1, MZI-arm=1, relative-phase=1), estimated DC pads=4 (includes common ground)
+  Waveguide terminations=1 (input spare=1, unused boundary=0), exposed component ports=4, WG seams=5
+  device bbox=685.688 x 318.519 um
+  Minimum unrelated-waveguide gap=6.9999 um; intended coupling interfaces=4
+  Ring port audit: 3 pulleys, 6 distinct bus ends used once, CW/CCW verified
+
+lattice_n1: PASS
+  Rings=6, MZIs=9 (edge=6, input=3), inputs=3, outputs=6
+  Heaters=30 (ring=6, MZI-arm=9, relative-phase=15), estimated DC pads=31 (includes common ground)
+  Waveguide terminations=3 (input spare=3, unused boundary=0), exposed component ports=0, WG seams=72
+  Pitch=786.993 um, axial geometry minimum=739.685 um, dL=314.159 um, smallest routing bend R=30 um
+  chip bbox=2695.669 x 2546.270 um
+  Minimum unrelated-waveguide gap=6.9989 um; intended coupling interfaces=27
+  Ring port audit: 18 pulleys, 36 distinct bus ends used once, CW/CCW verified
+
+lattice_n3: PASS
+  Rings=24, MZIs=34 (edge=30, input=4), inputs=4, outputs=8
+  Heaters=122 (ring=24, MZI-arm=34, relative-phase=64), estimated DC pads=123 (includes common ground)
+  Waveguide terminations=12 (input spare=4, unused boundary=8), exposed component ports=0, WG seams=280
+  Pitch=786.993 um, axial geometry minimum=739.685 um, dL=314.159 um, smallest routing bend R=30 um
+  chip bbox=5056.647 x 4689.774 um
+  Minimum unrelated-waveguide gap=6.9988 um; intended coupling interfaces=106
+  Ring port audit: 72 pulleys, 144 distinct bus ends used once, CW/CCW verified
+
+TOTAL ERRORS: 0

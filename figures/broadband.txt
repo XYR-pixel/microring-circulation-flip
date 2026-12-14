@@ -1,0 +1,63 @@
+narrow band, bus length 0       0 flips: S 1.0000, total peak 8.06%, lowest peak over loop phase 0.0001%
+narrow band, bus length 0       1 flip: S 0.0092, total peak 4.00%, lowest peak over loop phase 3.9747%
+narrow band, bus length 0       2 flips: S 0.9999, total peak 8.01%, lowest peak over loop phase 0.0006%
+narrow band, with bus length    0 flips: S 1.0000, total peak 8.06%, lowest peak over loop phase 0.0001%
+narrow band, with bus length    1 flip: S 0.0091, total peak 4.00%, lowest peak over loop phase 3.9747%
+narrow band, with bus length    2 flips: S 0.9999, total peak 8.01%, lowest peak over loop phase 0.0006%
+ring free spectral range 444.26 GHz, MZI period 444.26 GHz; resonances at 1557.15, 1553.57, 1550.00, 1546.45, 1542.91 nm
+fixed heaters, 0 flips, 1557.15 nm: loop phase 0: CW 8.392%, CCW 0.004%; loop phase pi: CW 0.002%, CCW 0.008%
+fixed heaters, 0 flips, 1553.57 nm: loop phase 0: CW 8.228%, CCW 0.003%; loop phase pi: CW 0.002%, CCW 0.007%
+fixed heaters, 0 flips, 1550.00 nm: loop phase 0: CW 8.063%, CCW 0.011%; loop phase pi: CW 0.006%, CCW 0.007%
+fixed heaters, 0 flips, 1546.45 nm: loop phase 0: CW 7.899%, CCW 0.002%; loop phase pi: CW 0.001%, CCW 0.005%
+fixed heaters, 0 flips, 1542.91 nm: loop phase 0: CW 7.735%, CCW 0.002%; loop phase pi: CW 0.001%, CCW 0.004%
+fixed heaters, 0 flips: largest output more than 40 GHz away from every ring resonance 1.9e-03%
+fixed heaters, 1 flip, 1557.15 nm: loop phase 0: CW 2.242%, CCW 2.051%; loop phase pi: CW 1.961%, CCW 2.048%
+fixed heaters, 1 flip, 1553.57 nm: loop phase 0: CW 2.133%, CCW 2.013%; loop phase pi: CW 1.983%, CCW 2.010%
+fixed heaters, 1 flip, 1550.00 nm: loop phase 0: CW 2.028%, CCW 1.971%; loop phase pi: CW 2.003%, CCW 1.971%
+fixed heaters, 1 flip, 1546.45 nm: loop phase 0: CW 1.929%, CCW 1.934%; loop phase pi: CW 2.022%, CCW 1.932%
+fixed heaters, 1 flip, 1542.91 nm: loop phase 0: CW 1.834%, CCW 1.894%; loop phase pi: CW 2.037%, CCW 1.893%
+fixed heaters, 1 flip: largest output more than 40 GHz away from every ring resonance 1.3e-03%
+fixed heaters, 2 flips, 1557.15 nm: loop phase 0: CW 0.002%, CCW 8.326%; loop phase pi: CW 0.008%, CCW 0.009%
+fixed heaters, 2 flips, 1553.57 nm: loop phase 0: CW 0.002%, CCW 8.170%; loop phase pi: CW 0.002%, CCW 0.007%
+fixed heaters, 2 flips, 1550.00 nm: loop phase 0: CW 0.011%, CCW 8.010%; loop phase pi: CW 0.006%, CCW 0.005%
+fixed heaters, 2 flips, 1546.45 nm: loop phase 0: CW 0.001%, CCW 7.847%; loop phase pi: CW 0.001%, CCW 0.005%
+fixed heaters, 2 flips, 1542.91 nm: loop phase 0: CW 0.001%, CCW 7.683%; loop phase pi: CW 0.005%, CCW 0.004%
+fixed heaters, 2 flips: largest output more than 40 GHz away from every ring resonance 1.9e-03%
+    extent above 5% of the local maximum, 0 flips, 1557.15 nm: -1.25 to +1.25 GHz
+    extent above 5% of the local maximum, 0 flips, 1553.57 nm: -1.20 to +1.20 GHz
+    extent above 5% of the local maximum, 0 flips, 1550.00 nm: -1.15 to +1.16 GHz
+    extent above 5% of the local maximum, 0 flips, 1546.45 nm: -1.15 to +1.15 GHz
+    extent above 5% of the local maximum, 0 flips, 1542.91 nm: -1.11 to +1.10 GHz
+    extent above 5% of the local maximum, 1 flip, 1557.15 nm: -1.25 to +1.25 GHz
+    extent above 5% of the local maximum, 1 flip, 1553.57 nm: -1.20 to +1.20 GHz
+    extent above 5% of the local maximum, 1 flip, 1550.00 nm: -1.15 to +1.16 GHz
+    extent above 5% of the local maximum, 1 flip, 1546.45 nm: -1.15 to +1.15 GHz
+    extent above 5% of the local maximum, 1 flip, 1542.91 nm: -1.11 to +1.10 GHz
+    extent above 5% of the local maximum, 2 flips, 1557.15 nm: -1.25 to +1.25 GHz
+    extent above 5% of the local maximum, 2 flips, 1553.57 nm: -1.20 to +1.20 GHz
+    extent above 5% of the local maximum, 2 flips, 1550.00 nm: -1.15 to +1.16 GHz
+    extent above 5% of the local maximum, 2 flips, 1546.45 nm: -1.15 to +1.15 GHz
+    extent above 5% of the local maximum, 2 flips, 1542.91 nm: -1.11 to +1.10 GHz
+1557.15 nm, heaters set at 1550 nm: MZI cross power 51.8%, Qe 2.06e+05
+    0 flips: S 0.99998, total peak 8.392%, ports CW 8.392%, CCW 0.000%
+    1 flip: S 0.02894, total peak 4.291%, ports CW 2.242%, CCW 2.062%
+    2 flips: S 0.99827, total peak 8.327%, ports CW 0.008%, CCW 8.326%
+1553.57 nm, heaters set at 1550 nm: MZI cross power 51.0%, Qe 2.13e+05
+    0 flips: S 0.99998, total peak 8.228%, ports CW 8.228%, CCW 0.000%
+    1 flip: S 0.01515, total peak 4.144%, ports CW 2.133%, CCW 2.017%
+    2 flips: S 0.99941, total peak 8.170%, ports CW 0.002%, CCW 8.170%
+1550.00 nm, heaters set at 1550 nm: MZI cross power 50.2%, Qe 2.20e+05
+    0 flips: S 0.99998, total peak 8.063%, ports CW 8.063%, CCW 0.001%
+    1 flip: S 0.00905, total peak 4.000%, ports CW 2.030%, CCW 1.972%
+    2 flips: S 0.99986, total peak 8.010%, ports CW 0.001%, CCW 8.010%
+1546.45 nm, heaters set at 1550 nm: MZI cross power 49.4%, Qe 2.27e+05
+    0 flips: S 0.99998, total peak 7.899%, ports CW 7.899%, CCW 0.000%
+    1 flip: S 0.01232, total peak 3.954%, ports CW 2.022%, CCW 1.936%
+    2 flips: S 0.99970, total peak 7.847%, ports CW 0.001%, CCW 7.847%
+1542.91 nm, heaters set at 1550 nm: MZI cross power 48.5%, Qe 2.35e+05
+    0 flips: S 0.99998, total peak 7.735%, ports CW 7.735%, CCW 0.000%
+    1 flip: S 0.02555, total peak 3.930%, ports CW 2.037%, CCW 1.899%
+    2 flips: S 0.99891, total peak 7.683%, ports CW 0.005%, CCW 7.683%
+grid check, 1 flip, 1553.57 nm: largest output 2.1328% (0.05 GHz step), 2.1328% (0.01 GHz step)
+finer grid (0.05 GHz) between two resonances: largest output 0 flips 2.0e-03%, 1 flip 4.4e-04%, 2 flips 2.0e-03%
+time 74 s

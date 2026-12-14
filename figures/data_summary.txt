@@ -1,0 +1,20 @@
+netlist v4, edge paths 804.822035 / 490.663035 um, Qe 2.2e+05, Qi 1e+06, coupler 0.5017
+two rings, 44 um: keep CW 0.1119 CCW 2.38e-34; flip CW 7.35e-07 CCW 0.1119; wrong/right in flip 0.0000
+two rings, 35 um: keep CW 0.1119 CCW 2.22e-34; flip CW 4.76e-03 CCW 0.1106; wrong/right in flip 0.0431
+hexagon, 0 flips (): S 1.0000, total peak 0.0803, lowest peak over loop phase 9.27e-07, port peaks CCW/CW [0.     0.0803]
+hexagon, 1 flips (0,): S 0.0090, total peak 0.0403, lowest peak over loop phase 4.00e-02, port peaks CCW/CW [0.0201 0.0202]
+hexagon, 2 flips (0, 3): S 1.0000, total peak 0.0803, lowest peak over loop phase 1.24e-06, port peaks CCW/CW [0.0803 0.    ]
+errors, backscatter 19 MHz, 0 flips: S mean 0.980 [5% 0.958, 95% 0.998], peak 0.0740
+errors, backscatter 19 MHz, 1 flips: S mean 0.118 [5% 0.037, 95% 0.220], peak 0.0421
+errors, backscatter 19 MHz, 2 flips: S mean 0.972 [5% 0.943, 95% 0.994], peak 0.0738
+errors, backscatter 19 MHz, 3 flips: S mean 0.160 [5% 0.051, 95% 0.308], peak 0.0438
+errors, backscatter 97 MHz, 0 flips: S mean 0.956 [5% 0.903, 95% 0.995], peak 0.0717
+errors, backscatter 97 MHz, 1 flips: S mean 0.248 [5% 0.082, 95% 0.434], peak 0.0467
+errors, backscatter 97 MHz, 2 flips: S mean 0.950 [5% 0.889, 95% 0.992], peak 0.0716
+errors, backscatter 97 MHz, 3 flips: S mean 0.267 [5% 0.090, 95% 0.467], peak 0.0475
+control keep    : S 0.980, peak/keep 1.000, best port/keep 0.996
+control flip    : S 0.120, peak/keep 0.574, best port/keep 0.330
+control flip_end: S 0.143, peak/keep 0.579, best port/keep 0.327
+control cut_mid : S 0.003, peak/keep 0.239, best port/keep 0.238
+control cut_end : S 0.003, peak/keep 0.486, best port/keep 0.485
+control detune  : S 0.089, peak/keep 0.428, best port/keep 0.426
